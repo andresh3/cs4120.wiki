@@ -4,6 +4,8 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary>I - Foundations</summary>
+
+
 1. [Introduction]
    - 1.1 Algorithms
    - 1.2 Algorithms as a technology
