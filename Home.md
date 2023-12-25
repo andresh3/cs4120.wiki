@@ -14,7 +14,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
    - 2.2 Analyzing algorithms
    - 2.3 Designing Algorithms
 3. Characterizing RunTimes
-   - 3.1 O-notation, $`\OMEGA`$-notation, and $`\THETA`$-notation
+   - 3.1 O-notation, `$\OMEGA$`-notation, and `$\THETA$`-notation
    - 3.2 Asymptotic notation: formal definitions
    - 3.3 Standard notations and common functions
 4. Divide and Conquer
