@@ -34,6 +34,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary> II - Sorting and Order Statistics </summary>
+
 6. Heapsort
 7. Quicksort
 8. Sorting in Linear Time
@@ -42,6 +43,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary> III - Data Structures </summary>
+
 10. Elementary Data Structures
 11. Hash Tables
 12. Binary Search Trees
@@ -50,6 +52,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary> IV - Advanced Design and Analysis Techniques </summary>
+
 14. Dynamic Programming 
 15. Greddy Algorithms
 16. Amortized Analysis
@@ -57,6 +60,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary> V - Advanced Data Structures </summary>
+
 17. Augmenting Data Structures
 18. B-Trees
 19. Data Structures for Disjoint Sets
@@ -65,6 +69,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary> VI - Graph Algorithms </summary>
+
 20. Elementary Graph Algorithms
 21. Minimum Spanning Trees
 22. Single-Source Shortest Paths
@@ -76,6 +81,7 @@ It will be updated once it is clear what content is being covered/cut, and notes
 
 <details>
 <summary> VII - Selected Topics</summary>
+
 26. Parallel Algorithms
 27. Outline Algorithms
 28. Matrix Operations
