@@ -6,8 +6,22 @@ Welcome to the cs4120 wiki!
 | Day | Topics(s) | Applicable Reading |
 | --- | ----- | ----- |
 | [Mon](108) | Introduction, Syllabus | Page XXX |
+| [Wed](108) | -- | -- |
+| [Fri](108) | -- | -- |
 
 </details>
+
+<!-- format:
+<details><summary>Week One</summary>
+
+| Day | Topics(s) | Applicable Reading |
+| --- | ----- | ----- |
+| [Mon](108) | Introduction, Syllabus | Page XXX |
+| [Wed](108) | -- | -- |
+| [Fri](108) | -- | -- |
+
+</details>
+-->
 
 
 
