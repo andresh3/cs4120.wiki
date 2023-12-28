@@ -1,1 +1,1 @@
-[←Home](https://github.com/andresh3/cs4120/wiki)
+[← Home](https://github.com/andresh3/cs4120/wiki)
