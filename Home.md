@@ -1,9 +1,14 @@
 Welcome to the cs4120 wiki!
 ### Lecture Notes
 
-| Date | Topic |
-| ---- | ----- |
-| [1/08](108) | Introduction/Syllabus Day |
+<details><summary>Week One</summary>
+
+| Day | Topics(s) | Applicable Reading |
+| --- | ----- | ----- |
+| [Mon](108) | Introduction, Syllabus | Page XXX |
+
+</details>
+
 
 
 ### text book summaries
