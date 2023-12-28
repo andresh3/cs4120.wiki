@@ -1,7 +1,11 @@
 Welcome to the cs4120 wiki!
-Below is a complete list of our book's chapters, excluding the appendix.
-It will be updated once it is clear what content is being covered/cut, and notes for each section will be added. 
+### Lecture Notes
+(1/08)[108] - Introduction/Syllabus Day
 
+
+### text book summaries
+
+Full list of chapters is enumerated, feel free to contribute by summarizing a chapter and PMing or editing the wiki)
 <details>
 <summary>I - Foundations</summary>
 
