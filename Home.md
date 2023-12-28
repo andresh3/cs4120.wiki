@@ -2,7 +2,7 @@ Welcome to the cs4120 wiki!
 ### Lecture Notes
 
 | Date | Topic |
-|==|==|
+====
 | [1/08](108) | Introduction/Syllabus Day |
 
 
