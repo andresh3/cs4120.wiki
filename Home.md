@@ -1,6 +1,9 @@
 Welcome to the cs4120 wiki!
 ### Lecture Notes
-(1/08)[108] - Introduction/Syllabus Day
+
+| Date | Topic |
+|==|==|
+| [1/08](108) | Introduction/Syllabus Day |
 
 
 ### text book summaries
