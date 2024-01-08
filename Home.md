@@ -3,22 +3,22 @@ Welcome to the cs4120 wiki!
 
 <details><summary>Week One</summary>
 
-| Day | Topics(s) | Applicable Reading |
-| --- | ----- | ----- |
-| [Mon](108) | Introduction, Syllabus | NA |
-| [Wed](110) | -- | -- |
-| [Fri](112) | -- | -- |
+| Day | Topics(s) | Applicable Reading | HW & Assigned Work |
+| --- | ----- | ----- | --- |
+| [Mon](108) | Introduction, Syllabus | NA | -- |
+| [Wed](110) | -- | -- | -- |
+| [Fri](112) | -- | -- | -- |
 
 </details>
 
 <!-- format:
 <details><summary>Week One</summary>
 
-| Day | Topics(s) | Applicable Reading |
-| --- | ----- | ----- |
-| [Mon](108) | Introduction, Syllabus | Page XXX |
-| [Wed](108) | -- | -- |
-| [Fri](108) | -- | -- |
+| Day | Topics(s) | Applicable Reading | HW & Assigned Work |
+| --- | ----- | ----- | --- |
+| [Mon](108) | Introduction, Syllabus | Page XXX | | assignment X |
+| [Wed](108) | -- | -- | -- |
+| [Fri](108) | -- | -- | -- |
 
 </details>
 -->
