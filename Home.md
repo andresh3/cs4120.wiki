@@ -5,8 +5,8 @@ Welcome to the cs4120 wiki!
 
 | Day | Topics(s) | Applicable Reading | HW & Assigned Work |
 | --- | ----- | ----- | --- |
-| [Mon](108) | Introduction, Syllabus | NA | -- |
-| [Wed](110) | -- | -- | -- |
+| Mon | Introduction, Syllabus | Sections 1.1-1.2 | HW0 (canvas) due:Jan17 |
+| [Wed](110) | -- | -- | HW 1 (canvas) due:Jan26 |
 | [Fri](112) | -- | -- | -- |
 
 </details>
