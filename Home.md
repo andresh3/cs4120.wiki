@@ -11,6 +11,16 @@ Welcome to the cs4120 wiki!
 
 </details>
 
+<details><summary>Week Two</summary>
+
+| Day | Topics(s) | Applicable Reading | HW & Assigned Work |
+| --- | ----- | ----- | --- |
+| [Mon](115) | - | - | | - |
+| [Wed](117) | -- | -- | -- |
+| [Fri](119) | -- | -- | -- |
+
+</details>
+
 <!-- format:
 <details><summary>Week One</summary>
 
